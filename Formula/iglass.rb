@@ -4,8 +4,8 @@
 class Iglass < Formula
   desc "Liquid Glass theme for iTerm2, Ghostty, kitty and Warp"
   homepage "https://github.com/vukkt/iglass"
-  url "https://github.com/vukkt/iglass/archive/refs/tags/v1.7.0.tar.gz"
-  sha256 "cfd4bc3dc1e2069b9b5f240b4f8e6ccc87eaafa005866f6b0da5bf98fc41a382"
+  url "https://github.com/vukkt/iglass/archive/refs/tags/v1.7.1.tar.gz"
+  sha256 "37df0ca3a4626f1e81f2a06681a6480b6922844b3ca0398ab6fec62648248db9"
   license "MIT"
 
   on_linux do
